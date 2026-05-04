@@ -86,7 +86,7 @@ public class tictactoepvc {
             computerMove = rand.nextInt(9) + 1;
         }
         
-        System.out.println("Computer chose " + computerMove);
+        System.out.println("Machine chose " + computerMove);
         MachinePlacement.add(computerMove);
         placeMove(board, computerMove, 'O');
     }
@@ -127,26 +127,6 @@ public class tictactoepvc {
 				   {' ', '|', ' ', '|', ' '} };
 	
 		print(board); //method that prints the board out
-		
-		while(true) {
-		System.out.println("Would you like to play against the machine (1) or multiplayer (2): ");
-		int choice = scan.nextInt();
-		
-		if(choice == 1) {
-			
-			break; //exit loop if valid
-		}else if (choice == 2) {
-			
-			
-			break; //exit loop if valid
-		}else {
-			System.out.println("Invalid, please try again.");
-			//invalid, loop runs again
-		}
-	}
-		
-		System.out.println("Reading right to left, each position on the board");
-		System.out.println("corresponds to the numbers 1 - 9");
 		
 		while (true) {
 			playerTurn(board, scan);
